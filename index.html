@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiorenzo Marinelli, fotografo e videomaker tra Imola e San Marino</title>
+  <meta name="description" content="Fotografo e videomaker tra Imola e San Marino. Foto, reel e grafica per gare, eventi e persone: perché certi istanti succedono una volta sola.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="img/atletica/apertura.jpg">
+  <link rel="stylesheet" href="css/bootstrap-grid.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <!-- ===== elementi fissi (fuori dallo scroll morbido) ===== -->
+  <header class="topbar">
+    <a href="#apertura" class="topbar__name">Fiorenzo Marinelli</a>
+    <button class="topbar__toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="topbar__word">Menu</span><span class="topbar__icon" aria-hidden="true"></span></button>
+    <nav class="nav" id="menu" aria-label="Principale">
+      <div class="nav__group">
+        <p class="nav__label">Metodo</p>
+        <div class="nav__panel">
+          <a href="#obiettivo"><img src="img/imola/curva.jpg" alt="" loading="lazy" width="2000" height="1333" decoding="async"><span>Obiettivo</span></a>
+          <a href="#luce"><img src="img/luce/luce-3.jpg" alt="" loading="lazy" width="1152" height="1800" decoding="async"><span>Luce</span></a>
+          <a href="#impostazioni"><img src="img/atletica/atletica-18.jpg" alt="" loading="lazy" width="1200" height="1800" decoding="async"><span>Impostazioni</span></a>
+          <a href="#scatto"><img src="img/atletica/raffica-46.jpg" alt="" loading="lazy" width="933" height="1400" decoding="async"><span>Scatto</span></a>
+          <a href="#sviluppo"><img src="img/vienna/vienna-24.jpg" alt="" loading="lazy" width="1800" height="1199" decoding="async"><span>Sviluppo</span></a>
+        </div>
+      </div>
+      <div class="nav__group">
+        <p class="nav__label">Lavori</p>
+        <div class="nav__panel">
+          <button type="button" data-gallery="atletica"><img src="img/atletica/atletica-07.jpg" alt="" loading="lazy" width="1200" height="1800" decoding="async"><span>Atletica</span></button>
+          <button type="button" data-gallery="vienna"><img src="img/vienna/vienna-17.jpg" alt="" loading="lazy" width="1200" height="1800" decoding="async"><span>Vienna</span></button>
+          <button type="button" data-gallery="imola"><img src="img/imola/imola-12.jpg" alt="" loading="lazy" width="1800" height="1200" decoding="async"><span>Imola Classic</span></button>
+          <a href="#design"><img src="img/caroselli/cover.jpg" alt="" loading="lazy" width="1080" height="1350" decoding="async"><span>Caroselli</span></a>
+          <a href="#video"><img src="img/video/tonale-poster.jpg" alt="" loading="lazy" width="1600" height="900" decoding="async"><span>Video</span></a>
+        </div>
+      </div>
+      <a class="nav__direct" href="#contatti">Contatti</a>
+      <div class="nav__preview" aria-hidden="true"><img src="img/atletica/atletica-07.jpg" alt="" width="1200" height="1800" decoding="async"></div>
+    </nav>
+  </header>
+
+  <!-- Galleria a schermo intero: si riempie da assets/dati/foto.js -->
+  <div class="gallery" role="dialog" aria-modal="true" aria-labelledby="gallery-title" hidden>
+    <div class="gallery__bar">
+      <h2 id="gallery-title" class="gallery__title">Galleria</h2>
+      <span class="gallery__count"></span>
+      <button class="btn gallery__close" type="button">Chiudi</button>
+    </div>
+    <div class="gallery__grid"></div>
+    <div class="lightbox" hidden>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Foto precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+      <figure class="lightbox__fig"><figcaption></figcaption></figure>
+      <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Foto successiva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+      <button class="btn btn--inverse lightbox__close" type="button">Torna alla galleria</button>
+    </div>
+  </div>
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <main>
+
+        <!-- ============ APERTURA ============
+             L'asticella è quella vera, intera: a destra la foto sviluppata,
+             a sinistra il resto dell'asta recuperato dal file RAW. -->
+        <section id="apertura" class="hero">
+          <div class="hero__stage">
+            <img class="hero__photo" src="img/atletica/apertura.jpg" alt="Un atleta supera di schiena l’asticella del salto in alto, che attraversa tutta la pagina" fetchpriority="high" width="3600" height="1817" decoding="async">
+          </div>
+          <div class="hero__text">
+            <h1 class="hero__title">Succede <span>una volta sola</span></h1>
+            <p class="lead hero__lead">Una curva, un salto, uno sguardo. Fotografo e filmo sport, motori e persone, perché quell’istante resti tuo.</p>
+            <div class="hero__actions">
+              <a href="#contatti" class="btn">Raccontami il tuo progetto</a>
+              <a href="#indice" class="link">Guarda i lavori</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ I PROGETTI ============ -->
+        <section id="progetti" class="section">
+          <div class="container-fluid">
+            <div class="row">
+              <div class="col-lg-9 col-xl-8">
+                <h2 class="h-xl split">Prima di scattare, so già cosa cerco</h2>
+              </div>
+            </div>
+            <div class="row gy-5 works">
+              <div class="col-lg-7">
+                <figure class="work">
+                  <div class="frame"><img src="img/imola/imola-14.jpg" alt="Prototipo da corsa rosso in pista a Imola, con lo sfondo mosso dalla velocità" loading="lazy" width="1800" height="1200" decoding="async"></div>
+                  <figcaption>
+                    <h3 class="h-m">Imola Classic</h3>
+                    <p>La velocità si deve sentire, anche in una foto ferma.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="col-sm-8 col-lg-4 offset-lg-1 works__down">
+                <figure class="work">
+                  <div class="frame"><img src="img/atletica/rincorsa.jpg" alt="L’atleta in piena rincorsa sulla pista rossa" loading="lazy" width="1333" height="2000" decoding="async"></div>
+                  <figcaption>
+                    <h3 class="h-m">Allenamento di atletica</h3>
+                    <p>Un salto dura meno di un secondo. L’immagine resta.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="col-sm-8 col-lg-4 works__up">
+                <figure class="work">
+                  <div class="frame"><img src="img/vienna/carrozza.jpg" alt="Una carrozza passa, mossa, davanti alla chiesa di San Michele a Vienna" loading="lazy" width="1333" height="2000" decoding="async"></div>
+                  <figcaption>
+                    <h3 class="h-m">Vienna</h3>
+                    <p>Una città che corre, raccontata un attimo alla volta.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="col-lg-6 offset-lg-2 align-self-center">
+                <p class="statement">Distanza, luce, movimento: quando arriva il momento, ho già deciso tutto. Tu pensa a viverlo, io penso a fermarlo.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ OBIETTIVO ============ -->
+        <section id="obiettivo" class="tint">
+          <div class="pin pin-lens">
+            <div class="container-fluid h-100">
+              <div class="row h-100 align-items-center gy-4">
+                <div class="col-lg-5 col-xl-4">
+                  <h2 class="h-l split">Dentro l’azione, anche da lontano</h2>
+                  <div class="states">
+                    <div class="state lens-state">
+                      <h3 class="h-s">Sigma 24-70 mm f/2.8</h3>
+                      <p>Al campo di atletica lavoro vicino alla pedana. L’atleta riempie la scena, e chi guarda la foto si sente lì, accanto a lui.</p>
+                    </div>
+                    <div class="state lens-state">
+                      <h3 class="h-s">Sigma 70-200 mm f/2.8</h3>
+                      <p>In autodromo la pista è lontana, eppure le auto sembrano venirti addosso. Il teleobiettivo cancella la distanza e porta la gara davanti ai tuoi occhi.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-7 col-xl-8">
+                  <div class="lens-photos">
+                    <img class="lens-photo" src="img/atletica/orizzontale.jpg" alt="Un salto ripreso con un’inquadratura ampia: l’atleta, l’asticella, gli alberi e il cielo" loading="lazy" width="2000" height="1333" decoding="async">
+                    <img class="lens-photo" src="img/imola/curva.jpg" alt="Auto storiche in fila sul rettilineo di Imola, con la prospettiva compressa dal teleobiettivo" loading="lazy" width="2000" height="1333" decoding="async">
+                  </div>
+                  <div class="lens-foot">
+                    <svg class="lens-svg" viewBox="0 30 640 200" role="img" aria-label="Disegno della fotocamera: cambiando obiettivo, l’angolo di campo si restringe">
+                      <path class="cone__shape" d="M330 130 L640 -53 L640 313 Z" />
+                      <g class="cam">
+                        <rect x="40" y="70" width="150" height="110" rx="10" />
+                        <rect x="60" y="52" width="46" height="18" rx="3" />
+                        <rect x="190" y="88" width="14" height="74" />
+                        <circle cx="82" cy="125" r="6" />
+                      </g>
+                      <g class="lens lens--short">
+                        <rect x="204" y="80" width="126" height="90" rx="4" />
+                        <path d="M236 80v90M298 80v90" />
+                      </g>
+                      <g class="lens lens--long">
+                        <rect x="204" y="78" width="220" height="94" rx="4" />
+                        <path d="M250 78v94M330 78v94M300 172h30v22h-30z" />
+                      </g>
+                    </svg>
+                    <dl class="readout">
+                      <div><dt>Focale</dt><dd class="js-fl">24 mm</dd></div>
+                      <div><dt>Angolo di campo</dt><dd class="js-aov">61°</dd></div>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ LUCE ============
+             Stesso campanile, quattro momenti: anche la pagina cambia luce. -->
+        <section id="luce" class="light">
+          <div class="pin pin-light">
+            <div class="container-fluid h-100">
+              <div class="row h-100 align-items-center gy-4">
+                <div class="col-lg-6">
+                  <h2 class="h-l split">La luce cambia tutto</h2>
+                  <p class="light__time" aria-hidden="true"><span class="js-clock">14:58</span></p>
+                  <div class="states">
+                    <div class="state light-state">
+                      <h3 class="h-s">Giorno</h3>
+                      <p>Il municipio di Vienna nel primo pomeriggio. Luce morbida, colori fedeli, ogni dettaglio al suo posto.</p>
+                    </div>
+                    <div class="state light-state">
+                      <h3 class="h-s">Tramonto</h3>
+                      <p>Quaranta minuti dopo, il sole accende soltanto la torre. Il resto della città è già in ombra.</p>
+                    </div>
+                    <div class="state light-state">
+                      <h3 class="h-s">Ora blu</h3>
+                      <p>Il cielo è ancora blu, la città è già accesa. Dura pochi minuti: bisogna essere nel posto giusto prima che comincino.</p>
+                    </div>
+                    <div class="state light-state">
+                      <h3 class="h-s">Notte</h3>
+                      <p>Resta solo la luce della città. Il buio nasconde il superfluo e lo sguardo va dove deve andare.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="light-photos">
+                    <img class="light-photo" src="img/luce/luce-1.jpg" alt="La torre del municipio di Vienna in pieno giorno" loading="lazy" width="1152" height="1800" decoding="async">
+                    <img class="light-photo" src="img/luce/luce-2.jpg" alt="La stessa torre accesa dal sole al tramonto" loading="lazy" width="1152" height="1800" decoding="async">
+                    <img class="light-photo" src="img/luce/luce-3.jpg" alt="La stessa torre illuminata contro un cielo blu profondo" loading="lazy" width="1152" height="1800" decoding="async">
+                    <img class="light-photo" src="img/luce/luce-4.jpg" alt="La stessa torre di notte, con gli orologi accesi" loading="lazy" width="1152" height="1800" decoding="async">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ IMPOSTAZIONI ============ -->
+        <section id="impostazioni">
+          <div class="pin pin-settings">
+            <div class="container-fluid h-100">
+              <div class="row h-100 align-items-center gy-4">
+                <div class="col-lg-6 order-lg-2">
+                  <h2 class="h-l split">Fermo il tempo,<br>o lo lascio correre</h2>
+                  <dl class="dials">
+                    <div class="dial dial--big">
+                      <dt>Tempo</dt>
+                      <dd class="dial__window"><span class="dial__reel"><span>1/1000</span><span>1/80</span><span>0,8 s</span></span></dd>
+                    </div>
+                    <div class="dial">
+                      <dt>Diaframma</dt>
+                      <dd class="dial__window"><span class="dial__reel"><span>f/2.8</span><span>f/10</span><span>f/22</span></span></dd>
+                    </div>
+                    <div class="dial">
+                      <dt>ISO</dt>
+                      <dd class="dial__window"><span class="dial__reel"><span>100</span><span>64</span><span>500</span></span></dd>
+                    </div>
+                  </dl>
+                  <div class="states">
+                    <div class="state set-state">
+                      <h3 class="h-s">Fermare</h3>
+                      <p>Un millesimo di secondo, e il salto resta sospeso. Un istante che a occhio nudo non riusciresti a vedere.</p>
+                    </div>
+                    <div class="state set-state">
+                      <h3 class="h-s">Accompagnare</h3>
+                      <p>Seguo l’auto mentre passa: lei resta al centro, il mondo intorno vola via. È così che una foto ferma va veloce.</p>
+                    </div>
+                    <div class="state set-state">
+                      <h3 class="h-s">Lasciare scorrere</h3>
+                      <p>Quasi un secondo di posa: le pareti restano immobili, le persone diventano un flusso. Tutta l’energia di un luogo in una sola immagine.</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                  <div class="set-photos">
+                    <img class="set-photo" src="img/atletica/atletica-18.jpg" alt="La sagoma dell’atleta in volo sopra l’asticella, in bianco e nero" loading="lazy" width="1200" height="1800" decoding="async">
+                    <img class="set-photo" src="img/imola/panning-458.jpg" alt="Una Ferrari rossa in pista, con lo sfondo strisciato" loading="lazy" width="2000" height="1333" decoding="async">
+                    <img class="set-photo" src="img/vienna/vienna-23.jpg" alt="La banchina della metropolitana di Vienna, affollata di persone in movimento" loading="lazy" width="1800" height="1200" decoding="async">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ SCATTO ============ -->
+        <section id="scatto" class="section">
+          <div class="container-fluid">
+            <div class="row gy-4 align-items-end">
+              <div class="col-lg-7">
+                <h2 class="h-xl split">Quattro istanti,<br>uno è quello giusto</h2>
+              </div>
+              <div class="col-lg-5 col-xl-4 offset-xl-1">
+                <p>Scatto il salto in sequenza, dallo stacco alla caduta, e tengo un solo fotogramma: quello che fa trattenere il respiro. A te arrivano soltanto le immagini migliori.</p>
+              </div>
+            </div>
+          </div>
+          <!-- la raffica come un provino: quattro istanti dello stesso salto -->
+          <div class="sequence">
+            <figure><div class="frame"><img src="img/atletica/raffica-44.jpg" alt="Primo fotogramma: lo stacco da terra" loading="lazy" width="933" height="1400" decoding="async"></div><figcaption>Stacco</figcaption></figure>
+            <figure><div class="frame"><img src="img/atletica/raffica-45.jpg" alt="Secondo fotogramma: le spalle superano l’asticella" loading="lazy" width="933" height="1400" decoding="async"></div><figcaption>Salita</figcaption></figure>
+            <figure class="is-keep"><div class="frame"><img src="img/atletica/raffica-46.jpg" alt="Terzo fotogramma: la schiena arcuata sopra l’asticella" loading="lazy" width="933" height="1400" decoding="async"></div><figcaption>Valicamento, lo scatto scelto</figcaption></figure>
+            <figure><div class="frame"><img src="img/atletica/raffica-47.jpg" alt="Quarto fotogramma: le gambe superano l’asticella" loading="lazy" width="933" height="1400" decoding="async"></div><figcaption>Caduta</figcaption></figure>
+          </div>
+          <div class="container-fluid">
+            <div class="row gy-5 align-items-center after-sequence">
+              <div class="col-lg-5">
+                <h3 class="h-m">Se si può fare meglio, ci riprovo</h3>
+                <p>Tra un salto e l’altro l’atleta rivede il suo gesto, io rivedo le mie foto. Se un’immagine non mi convince, cambio posizione e sono pronto per il salto successivo.</p>
+                <button class="btn" type="button" data-gallery="atletica">Guarda le 24 foto di atletica</button>
+              </div>
+              <div class="col-lg-6 offset-lg-1">
+                <div class="frame"><img src="img/atletica/revisione.jpg" alt="L’atleta rivede il salto sul telefono insieme a un compagno" loading="lazy" width="1333" height="2000" decoding="async"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Panning: la pagina scorre di lato, come la fotocamera che segue l'auto -->
+        <section id="panning" class="strip-section" aria-label="Imola Classic, la tecnica del panning">
+          <div class="strip" data-strip>
+            <div class="strip__track">
+              <div class="strip__intro">
+                <h2 class="h-l">La velocità si vede</h2>
+                <p>Muovo la fotocamera insieme all’auto e scatto mentre passa. Si chiama panning: servono molti tentativi, ma quando riesce ti sembra di sentire il motore.</p>
+                <button class="btn" type="button" data-gallery="imola">Guarda le 20 foto di Imola</button>
+              </div>
+              <figure><div class="frame"><img src="img/imola/panning-172.jpg" alt="Ferrari rossa numero 172 in pista, con lo sfondo mosso" width="2000" height="1333" decoding="async"></div><figcaption>179 mm, 1/80, f/13</figcaption></figure>
+              <figure><div class="frame"><img src="img/imola/panning-havoline.jpg" alt="Prototipo nero e giallo in uscita di curva" width="2000" height="1333" decoding="async"></div><figcaption>200 mm, 1/50, f/11</figcaption></figure>
+              <figure><div class="frame"><img src="img/imola/panning-55.jpg" alt="Porsche numero 55 lungo il guard rail verde" width="2000" height="1333" decoding="async"></div><figcaption>190 mm, 1/80, f/10</figcaption></figure>
+              <figure><div class="frame"><img src="img/imola/panning-74.jpg" alt="Auto rossa numero 74 accanto al cordolo" width="2000" height="1333" decoding="async"></div><figcaption>200 mm, 1/80, f/13</figcaption></figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="section vienna-set" aria-label="Vienna, selezione di fotografie">
+          <div class="container-fluid">
+            <div class="row gy-4 gx-4">
+              <div class="col-lg-8"><div class="frame"><img src="img/vienna/vienna-18.jpg" alt="Un passante mosso davanti al Museo di storia dell’arte di Vienna" loading="lazy" width="1800" height="1200" decoding="async"></div></div>
+              <div class="col-lg-4 d-flex flex-column justify-content-between gap-4">
+                <div>
+                  <h2 class="h-l split">Ogni strada ha un volto</h2>
+                  <p>Palazzi, passanti, ritratti e luci di Natale. Vienna come la ricordi quando torni a casa, non come sulle cartoline.</p>
+                  <button class="btn" type="button" data-gallery="vienna">Guarda le 29 foto di Vienna</button>
+                </div>
+              </div>
+              <div class="col-6 col-lg-4"><div class="frame"><img src="img/vienna/vienna-12.jpg" alt="Ritratto in bianco e nero di un ragazzo con il berretto che si sistema il colletto" loading="lazy" width="1200" height="1800" decoding="async"></div></div>
+              <div class="col-6 col-lg-4"><div class="frame"><img src="img/vienna/vienna-14.jpg" alt="Ritratto di una ragazza sorridente appoggiata a una balaustra di marmo" loading="lazy" width="1200" height="1800" decoding="async"></div></div>
+              <div class="col-6 col-lg-4"><div class="frame"><img src="img/vienna/vienna-17.jpg" alt="Il municipio di Vienna in bianco e nero, dissolto dal movimento della fotocamera" loading="lazy" width="1200" height="1800" decoding="async"></div></div>
+              <div class="col-6 col-lg-4 d-lg-none"><div class="frame"><img src="img/vienna/vienna-07.jpg" alt="Due uomini con un cane bianco, in bianco e nero" loading="lazy" width="1200" height="1800" decoding="async"></div></div>
+              <div class="col-12"><div class="frame"><img src="img/vienna/vienna-29.jpg" alt="L’ingresso illuminato del mercatino di Natale davanti al municipio di Vienna" loading="lazy" width="1800" height="1200" decoding="async"></div></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ VIDEO ============
+             I contenuti stanno in assets/dati/video.js: per aggiungere un video si modifica solo quel file. -->
+        <section id="video" class="video">
+          <div class="video__stage">
+            <h2 class="video__title"><span>Certe storie hanno</span> <span>bisogno di muoversi</span></h2>
+            <div class="video__frame">
+              <video muted loop playsinline preload="none"></video>
+              <div class="video__bar">
+                <button class="video__btn" type="button" data-do="play" aria-label="Metti in pausa"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="i-play" d="M6 3.5v17l14-8.5z"/></svg></button>
+                <input class="video__seek" type="range" min="0" max="1000" value="0" aria-label="Avanzamento del video">
+                <button class="video__btn video__btn--text" type="button" data-do="audio" aria-pressed="false">Attiva l’audio</button>
+                <button class="video__btn" type="button" data-do="full" aria-label="Schermo intero"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6v2.6H5.6V9zM15 3h6v6h-2.6V5.6H15zM3 15h2.6v3.4H9V21H3zM18.400 15H21v6h-6v-2.600h3.400z"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <div class="container-fluid video__info">
+            <div class="video__tabs" role="group" aria-label="Scegli il video"></div>
+            <div class="row gy-4">
+              <div class="col-lg-6">
+                <h3 class="h-xl video__name"></h3>
+              </div>
+              <div class="col-lg-6 col-xl-5 offset-xl-1">
+                <div class="lead video__text"></div>
+                <a class="btn" href="#contatti">Voglio un video così</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ SVILUPPO ============ -->
+        <section id="sviluppo" class="section tint">
+          <div class="container-fluid">
+            <div class="row gy-5 align-items-center">
+              <div class="col-lg-6">
+                <h2 class="h-xl split">Il bello comincia dopo lo scatto</h2>
+                <p>Il file grezzo è solo il punto di partenza. Lavoro ogni immagine su luce, colore e contrasto, finché ha la stessa forza del momento che ho vissuto.</p>
+                <p>Trascina il cursore: a sinistra la foto come esce dalla fotocamera, a destra come te la consegno.</p>
+                <div class="histo">
+                  <span class="histo__label">Distribuzione della luce, dalle ombre alle luci</span>
+                  <svg class="histo__svg" viewBox="0 0 256 80" preserveAspectRatio="none" aria-hidden="true"><path class="histo__path" /></svg>
+                </div>
+                <div class="pairs" role="group" aria-label="Scegli la foto da confrontare"></div>
+              </div>
+              <div class="col-lg-6">
+                <div class="compare-box"><div class="compare">
+                  <img class="compare__after" src="img/prima-dopo/01-dopo.jpg" alt="La fotografia dopo lo sviluppo" loading="lazy" width="1000" height="1500" decoding="async">
+                  <div class="compare__before"><img src="img/prima-dopo/01-prima.jpg" alt="La stessa fotografia come file RAW" loading="lazy" width="1000" height="1500" decoding="async"></div>
+                  <span class="compare__tag compare__tag--l">Prima</span>
+                  <span class="compare__tag compare__tag--r">Dopo</span>
+                  <span class="compare__handle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6 3 12l6 6M15 6l6 6-6 6"/></svg></span>
+                  <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Confronto tra file RAW e foto sviluppata">
+                </div></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ DESIGN ============ -->
+        <section id="design" class="strip-section" aria-label="Dalla fotografia al design">
+          <div class="strip strip--slides" data-strip>
+            <div class="strip__track">
+              <div class="strip__intro">
+                <h2 class="h-l">Il post che ferma il pollice</h2>
+                <p>Sui social una bella foto, da sola, si perde. Per Imola Classic ho progettato un carosello che mette a confronto il dopo e il prima di ogni immagine, YES e BUT: una slide tira l’altra.</p>
+              </div>
+              <figure><div class="frame"><img src="img/caroselli/1.jpg" alt="Slide 1: una Porsche in due versioni di colore" width="1080" height="1350" decoding="async"></div></figure>
+              <figure><div class="frame"><img src="img/caroselli/2.jpg" alt="Slide 2: una Ford arancione vista di fronte" width="1080" height="1350" decoding="async"></div></figure>
+              <figure><div class="frame"><img src="img/caroselli/3.jpg" alt="Slide 3: Porsche azzurra e Ferrari rossa nel paddock" width="1080" height="1350" decoding="async"></div></figure>
+              <figure><div class="frame"><img src="img/caroselli/4.jpg" alt="Slide 4: il cambio di uno pneumatico" width="1080" height="1350" decoding="async"></div></figure>
+              <figure><div class="frame"><img src="img/caroselli/5.jpg" alt="Slide 5: una Ferrari in curva" width="1080" height="1350" decoding="async"></div></figure>
+              <figure><div class="frame"><img src="img/caroselli/6.jpg" alt="Slide 6: due auto in bagarre, con due inquadrature diverse" width="1080" height="1350" decoding="async"></div></figure>
+              <figure><div class="frame"><img src="img/caroselli/7.jpg" alt="Slide 7: la Ferrari numero 172 in panning" width="1080" height="1350" decoding="async"></div></figure>
+              <figure><div class="frame"><img src="img/caroselli/8.jpg" alt="Slide 8: una Maserati da corsa lungo il muretto" width="1080" height="1350" decoding="async"></div></figure>
+              <figure><div class="frame"><img src="img/caroselli/9.jpg" alt="Slide 9: un meccanico al lavoro" width="1080" height="1350" decoding="async"></div></figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="section colours" aria-label="Colours of Imola Classic">
+          <div class="container-fluid">
+            <div class="row gy-5 align-items-center">
+              <div class="col-lg-5 offset-lg-1 order-lg-2">
+                <h2 class="h-l split">Colours of Imola Classic</h2>
+                <p>Verde, rosso, bianco. Le livree storiche diventano una palette, e il carosello si riconosce al primo sguardo anche in mezzo a tanti altri.</p>
+                <p>Sfoglia le slide con le frecce o trascinandole.</p>
+              </div>
+              <div class="col-lg-6 order-lg-1">
+                <div class="ig" role="group" aria-roledescription="carosello" aria-label="Carosello Colours of Imola Classic" tabindex="0">
+                  <div class="ig__viewport">
+                    <div class="ig__track">
+                      <img src="img/caroselli/cover.jpg" alt="Copertina: due auto storiche in pista e il titolo Colours of Imola Classic" loading="lazy" width="1080" height="1350" decoding="async">
+                      <img src="img/caroselli/colori-1.jpg" alt="Griglia di fotografie sui toni del verde" loading="lazy" width="1080" height="1350" decoding="async">
+                      <img src="img/caroselli/colori-2.jpg" alt="Griglia di fotografie sui toni del rosso" loading="lazy" width="1080" height="1350" decoding="async">
+                      <img src="img/caroselli/colori-3.jpg" alt="Griglia di fotografie sui toni del bianco" loading="lazy" width="1080" height="1350" decoding="async">
+                    </div>
+                  </div>
+                  <div class="ig__controls">
+                    <button class="round ig__prev" type="button" aria-label="Slide precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+                    <span class="ig__count" aria-live="polite">1 di 4</span>
+                    <button class="round ig__next" type="button" aria-label="Slide successiva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ INDICE ============ -->
+        <section id="indice" class="section">
+          <div class="container-fluid">
+            <h2 class="h-l split">Guarda con i tuoi occhi</h2>
+            <ul class="index-list">
+              <li><button type="button" data-gallery="atletica"><span class="index-list__name">Allenamento di atletica</span><span class="index-list__photos" aria-hidden="true"><img src="img/atletica/atletica-07.jpg" alt="" loading="lazy" width="1200" height="1800" decoding="async"><img src="img/atletica/rincorsa.jpg" alt="" loading="lazy" width="1333" height="2000" decoding="async"><img src="img/atletica/atletica-18.jpg" alt="" loading="lazy" width="1200" height="1800" decoding="async"></span></button></li>
+              <li><button type="button" data-gallery="vienna"><span class="index-list__name">Vienna</span><span class="index-list__photos" aria-hidden="true"><img src="img/vienna/vienna-20.jpg" alt="" loading="lazy" width="1200" height="1800" decoding="async"><img src="img/vienna/vienna-12.jpg" alt="" loading="lazy" width="1200" height="1800" decoding="async"><img src="img/vienna/vienna-29.jpg" alt="" loading="lazy" width="1800" height="1200" decoding="async"></span></button></li>
+              <li><button type="button" data-gallery="imola"><span class="index-list__name">Imola Classic</span><span class="index-list__photos" aria-hidden="true"><img src="img/imola/imola-12.jpg" alt="" loading="lazy" width="1800" height="1200" decoding="async"><img src="img/imola/imola-14.jpg" alt="" loading="lazy" width="1800" height="1200" decoding="async"><img src="img/imola/imola-17.jpg" alt="" loading="lazy" width="1800" height="1200" decoding="async"></span></button></li>
+              <li><a href="#design"><span class="index-list__name">Caroselli Imola Classic</span><span class="index-list__photos" aria-hidden="true"><img src="img/caroselli/cover.jpg" alt="" loading="lazy" width="1080" height="1350" decoding="async"><img src="img/caroselli/2.jpg" alt="" loading="lazy" width="1080" height="1350" decoding="async"><img src="img/caroselli/7.jpg" alt="" loading="lazy" width="1080" height="1350" decoding="async"></span></a></li>
+              <li><a href="#video"><span class="index-list__name">Passo del Tonale</span><span class="index-list__photos" aria-hidden="true"><img src="img/video/tonale-2.jpg" alt="" loading="lazy" width="640" height="360" decoding="async"><img src="img/video/tonale-4.jpg" alt="" loading="lazy" width="640" height="360" decoding="async"><img src="img/video/tonale-6.jpg" alt="" loading="lazy" width="640" height="360" decoding="async"></span></a></li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ============ CONTATTI ============ -->
+        <section id="contatti" class="contact">
+          <div class="container-fluid">
+            <div class="row gy-5">
+              <div class="col-lg-7">
+                <h2 class="h-xl split">Il prossimo istante è il tuo</h2>
+                <p class="lead">Hai una gara, un evento o un’idea da raccontare? Scrivimi due righe: dalla prima foto all’ultimo post, me ne occupo io. Sono Fiorenzo Marinelli, fotografo e videomaker tra Imola e San Marino, dove studio Design all’Università.</p>
+                <p class="contact__links">
+                  <a class="contact__mail" href="mailto:f.164photographer@gmail.com">f.164photographer@gmail.com</a>
+                  <a class="contact__ig" href="https://www.instagram.com/164.ph/" target="_blank" rel="noopener" aria-label="Instagram, @164.ph"><img src="img/logo/instagram_bianco.png" alt="" width="240" height="240" decoding="async"></a>
+                </p>
+              </div>
+              <div class="col-sm-8 col-lg-4 offset-lg-1">
+                <div class="frame"><img class="contact__portrait" src="img/ritratto/fiorenzo-al-lavoro.jpg" alt="Fiorenzo Marinelli controlla l’inquadratura sulla sua videocamera" loading="lazy" width="1275" height="1700" decoding="async"></div>
+              </div>
+            </div>
+            <footer class="footer">
+              <img class="footer__logo" src="img/logo/logo_bianco.png" alt="Marchio 164" loading="lazy" width="1080" height="550" decoding="async">
+              <p>© 2026 Fiorenzo Marinelli</p>
+              <a class="link" href="#apertura">Torna all’inizio</a>
+            </footer>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+
+  <script src="assets/gsap/gsap.min.js"></script>
+  <script src="assets/gsap/ScrollTrigger.min.js"></script>
+  <script src="assets/gsap/ScrollSmoother.min.js"></script>
+  <script src="assets/gsap/SplitText.min.js"></script>
+  <script src="assets/dati/foto.js"></script>
+  <script src="assets/dati/video.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
