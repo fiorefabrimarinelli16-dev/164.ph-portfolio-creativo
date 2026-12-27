@@ -23,7 +23,8 @@ Laboratorio di web design & multimedia, Università di San Marino.
 Ogni `<img>` in index.html deve avere `width` e `height`: senza, la pagina cambia
 lunghezza mentre si carica e i capitoli fissi finiscono fuori posto.
 
-Le foto larghe più di 1200 px hanno una copia `-1200.jpg`: è quella indicata in `src`,
+Le foto larghe più di 1200 px hanno una copia `-1200.jpg` (`-800.jpg` nelle colonne `col-lg-4`):
+è quella indicata in `src`,
 mentre `srcset` lascia la versione grande agli schermi che ne hanno bisogno.
 
 ## Vederlo in locale
